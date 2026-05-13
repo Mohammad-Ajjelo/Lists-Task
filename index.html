@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title> lists-task </title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #eef2f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        .top {
+            background: #1e2a47;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .top h1 {
+            font-size: 28px;
+            margin: 0;
+        }
+
+        .top p {
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .menu-bar {
+            background: #2c3e66;
+            padding: 0 20px;
+        }
+
+        .menu-bar ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .menu-bar li {
+            position: relative;
+        }
+
+        .menu-bar li a {
+            display: block;
+            padding: 12px 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .menu-bar li a:hover {
+            background: #f39c12;
+        }
+
+        .menu-bar ul ul {
+            position: absolute;
+            top: 45px;
+            right: 0;
+            width: 170px;
+            background: white;
+            display: none;
+            border: 1px solid #ccc;
+        }
+
+        .menu-bar li:hover > ul {
+            display: block;
+        }
+
+        .menu-bar ul ul li {
+            border-bottom: 1px solid #eee;
+        }
+
+        .menu-bar ul ul li a {
+            color: #333;
+            background: white;
+            padding: 8px 15px;
+        }
+
+        .menu-bar ul ul li a:hover {
+            background: #f39c12;
+            color: white;
+        }
+
+        .menu-bar ul ul ul {
+            position: absolute;
+            top: 0;
+            right: 170px;
+            width: 160px;
+            background: #fef9e6;
+            display: none;
+        }
+
+        .menu-bar ul ul li:hover > ul {
+            display: block;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .section {
+            background: #fafafa;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-right: 5px solid #f39c12;
+        }
+
+        .section h3 {
+            margin: 0 0 10px 0;
+            color: #1e2a47;
+        }
+
+        footer {
+            background: #1e2a47;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 13px;
+        }
+
+        .note {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="top">
+    <h1> صفحة القوائم المطلوبة</h1>
+    <p>3 قوائم رئيسية | كل قائمة فيها قائمتين فرعيات | وكل فرعية فيها رابطين</p>
+</div>
+
+<div class="menu-bar">
+    <ul>
+        <li>
+            <a href="#">🥤 مشروبات</a>
+            <ul>
+                <li>
+                    <a href="#">غازية</a>
+                    <ul>
+                        <li><a href="#cola" style="color:#27ae60;">كوكاكولا</a></li>
+                        <li><a href="https://www.pepsi.com" target="_blank" style="color:#e67e22;">بيبسي</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">طبيعية</a>
+                    <ul>
+                        <li><a href="#orange" style="color:#27ae60;">عصير برتقال </a></li>
+                        <li><a href="https://www.almarai.com" target="_blank" style="color:#e67e22;">المراعي</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">🚗 سيارات</a>
+            <ul>
+                <li>
+                    <a href="#">ألمانية</a>
+                    <ul>
+                        <li><a href="#benz" style="color:#27ae60;">مرسيدس </a></li>
+                        <li><a href="https://www.bmw.com" target="_blank" style="color:#e67e22;">BMW </a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">يابانية</a>
+                    <ul>
+                        <li><a href="#toyota" style="color:#27ae60;">تويوتا </a></li>
+                        <li><a href="https://www.honda.com" target="_blank" style="color:#e67e22;">هوندا</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">🏢 عمارات</a>
+            <ul>
+                <li>
+                    <a href="#">للبيع</a>
+                    <ul>
+                        <li><a href="#apartment" style="color:#27ae60;">شقة 120م </a></li>
+                        <li><a href="https://www.bayut.com" target="_blank" style="color:#e67e22;">بيوت.كوم </a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">للإيجار</a>
+                    <ul>
+                        <li><a href="#rent" style="color:#27ae60;">شقة مفروشة </a></li>
+                        <li><a href="https://www.propertyfinder.com" target="_blank" style="color:#e67e22;">بروبرتي فايندر </a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+<div class="content">
+    <h2 style="text-align:center;">📍 الأقسام الداخلية</h2>
+
+    <div id="cola" class="section">
+        <h3>🥤 كوكاكولا</h3>
+        <p> قسم داخلي رقم 1. رابط داخلي من قائمة المشروبات → غازية.</p>
+    </div>
+
+    <div id="orange" class="section">
+        <h3>🍊 عصير برتقال طبيعي</h3>
+        <p> قسم داخلي رقم 2. رابط داخلي من قائمة المشروبات → طبيعية.</p>
+    </div>
+
+    <div id="benz" class="section">
+        <h3>🚙 مرسيدس بنز</h3>
+        <p> قسم داخلي رقم 3. رابط داخلي من قائمة السيارات → ألمانية.</p>
+    </div>
+
+    <div id="toyota" class="section">
+        <h3>🚘 تويوتا كورولا</h3>
+        <p> قسم داخلي رقم 4. رابط داخلي من قائمة السيارات → يابانية.</p>
+    </div>
+
+    <div id="apartment" class="section">
+        <h3>🏠 شقة 120 متر</h3>
+        <p> قسم داخلي رقم 5. رابط داخلي من قائمة العمارات → للبيع.</p>
+    </div>
+
+    <div id="rent" class="section">
+        <h3>🛋️ شقة مفروشة للإيجار</h3>
+        <p> قسم داخلي إضافي (الرابط السادس اختياري من قائمة العمارات → للإيجار).</p>
+    </div>
+</div>
+
+<footer>
+    <p>مشروع القوائم المتداخلة</p>
+</footer>
+
+</body>
+</html>
